@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[72292,["/ruizcoin-juego/_next/static/chunks/27la4haokgn0q.js","/ruizcoin-juego/_next/static/chunks/138esh_j70_so.js","/ruizcoin-juego/_next/static/chunks/221t2fnnh56ye.js"],""]
+3:I[35935,["/ruizcoin-juego/_next/static/chunks/27la4haokgn0q.js","/ruizcoin-juego/_next/static/chunks/138esh_j70_so.js","/ruizcoin-juego/_next/static/chunks/221t2fnnh56ye.js"],"default"]
+4:I[45599,["/ruizcoin-juego/_next/static/chunks/27la4haokgn0q.js","/ruizcoin-juego/_next/static/chunks/138esh_j70_so.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"flex-1 flex flex-col items-center justify-center px-5 py-8 w-full max-w-md mx-auto","children":[["$","$L2",null,{"href":"/","className":"self-start mb-6 inline-flex items-center gap-1 text-sm font-semibold text-gray-500 hover:text-amber-600 transition-colors","children":[["$","span",null,{"aria-hidden":true,"children":"←"}]," Módulos"]}],["$","$L3",null,{}]]}],[["$","script","script-0",{"src":"/ruizcoin-juego/_next/static/chunks/221t2fnnh56ye.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"yZGs_VoDTDq2lnvILsHUF"}
+6:null
